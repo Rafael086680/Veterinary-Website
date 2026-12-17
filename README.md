@@ -88,7 +88,7 @@ Projeto desenvolvido por:
 - **Arthur Andrade**
 
 **Disciplina:** Ferramentas Web e UX — Engenharia de Software
-**Instituição:** Católica SC — Jaraguá do Sul
+**Instituição:** Católica SC — Jaraguá do Sul 
 
 ## Licença
 
