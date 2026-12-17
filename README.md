@@ -84,7 +84,7 @@ Como o projeto não depende de back-end nem de build, basta:
 Projeto desenvolvido por:
 
 - **Rafael Rodrigues Antonio**
-- **Lorenzo Makdesi Pereira Ribeiro**
+- **Lorenzo Makdesi Pereira Ribeiro** 
 - **Arthur Andrade**
 
 **Disciplina:** Ferramentas Web e UX — Engenharia de Software
