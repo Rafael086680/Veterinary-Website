@@ -2,7 +2,7 @@
 
 Site institucional da **Patinha Feliz**, clínica veterinária e petshop fictícia localizada em Jaraguá do Sul/SC, desenvolvido como projeto acadêmico da disciplina de **Ferramentas Web e UX**.
 
-## Sobre o projeto
+## Sobre o projeto 
 
 O site apresenta a clínica, seus serviços e equipe, além de um formulário de contato/agendamento com validação completa em JavaScript. O projeto foi construído com **HTML5, CSS3 e JavaScript puro (vanilla)**, sem frameworks, com foco em:
 
@@ -26,7 +26,7 @@ patinha-feliz/
  
 ## Páginas
 
-| Página | Descrição |
+| Página | Descrição | 
 |---|---|
 | **Home** (`index.html`) | Hero de apresentação, diferenciais da clínica, preview de serviços, depoimentos e chamada para ação. |
 | **Sobre** (`sobre.html`) | História da clínica, valores, equipe veterinária e números (pets atendidos, satisfação, etc.). |
@@ -92,4 +92,4 @@ Projeto desenvolvido por:
 
 ## Licença
 
-Projeto desenvolvido para fins acadêmicos. Conteúdo fictício, sem fins comerciais.
+Projeto desenvolvido para fins acadêmicos. Conteúdo fictício, sem fins comerciais. 
