@@ -14,7 +14,7 @@ O site apresenta a clínica, seus serviços e equipe, além de um formulário de
 ## Estrutura de arquivos 
  
 ```
-patinha-feliz/
+patinha-feliz/ 
 ├── index.html        # Página inicial (Home)
 ├── sobre.html         # História, valores e equipe da clínica
 ├── servicos.html       # Catálogo de serviços com filtro por categoria e FAQ
